@@ -1,0 +1,16 @@
+node_modules
+.next
+.vercel
+.env*
+!.env.example
+public/ocr
+*.tsbuildinfo
+next-env.d.ts
+
+# Never commit candidate data
+/resumes/
+*.pdf
+*.doc
+*.docx
+*.xlsx
+resumes*.json
